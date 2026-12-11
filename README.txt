@@ -1,0 +1,1 @@
+GitHub Pages: リポジトリのルートに全ファイルを配置し、Settings > Pages > Deploy from a branch > main / root を選択。公開URLをSafariで開き、共有 > ホーム画面に追加。初回オンライン起動が必要。旧HTMLの記録はJSONバックアップで移行してください。
