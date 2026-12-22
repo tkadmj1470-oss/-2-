@@ -1,6 +1,6 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#69439b"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="ツイン2"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="robots" content="noindex,nofollow"><title>Personal Log</title><style>:root{color-scheme:light dark;--bg:#f5f0fa;--card:#fff;--fg:#30263e;--muted:#776b83;--line:#ded5e7;--accent:#69439b;--tint:#eee5f9}*{box-sizing:border-box}body{font:16px -apple-system,BlinkMacSystemFont,"Noto Sans",sans-serif;background:var(--bg);color:var(--fg);margin:0;padding:calc(16px + env(safe-area-inset-top)) 16px calc(92px + env(safe-area-inset-bottom));max-width:660px;margin-inline:auto}header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:18px}h1{font-size:23px;margin:0 0 4px}h2{font-size:19px;margin:0 0 14px}h3{font-size:15px;margin:18px 0 6px}section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}small,.muted{color:var(--muted);font-size:13px;line-height:1.5}label{display:block;margin:10px 0;font-size:14px;font-weight:600}input,textarea,button{font:inherit;box-sizing:border-box;border:1px solid var(--line);border-radius:9px;padding:10px;color:inherit;background:var(--card)}input,textarea{width:100%;margin-top:5px;min-height:44px;font-size:16px}button{cursor:pointer;min-height:44px;background:var(--accent);color:white;border:0;font-weight:600}button.secondary{background:var(--tint);color:var(--fg)}a{color:var(--accent);text-underline-offset:3px}nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding:8px 6px calc(8px + env(safe-area-inset-bottom));gap:4px;z-index:2}nav button{flex:1;background:transparent;color:var(--muted);font-size:13px;padding:8px 3px}nav button[aria-current="page"]{background:var(--tint);color:var(--accent)}table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}td,th{padding:9px 3px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}td:first-child,th:first-child{text-align:left}th{color:var(--muted);font-weight:600}tr:last-child td{border-bottom:none}.pair,.metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px}.metric{padding:12px;border-radius:12px;background:var(--tint);min-width:0}.metric strong{display:block;font-size:21px;margin-top:5px;word-break:break-word;font-variant-numeric:tabular-nums}.countrow{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line)}.countrow:last-child{border-bottom:none}.countrow label{margin:0;flex:1;min-width:0;font-size:14px}.step{display:flex;align-items:center;gap:5px;flex-shrink:0}.step button{width:42px;padding:0;font-size:21px}.step input{width:54px;text-align:center;padding:5px 1px;margin:0;font-variant-numeric:tabular-nums}.step input::-webkit-inner-spin-button{-webkit-appearance:none}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.actions button{flex:1}details{margin-top:10px}summary{cursor:pointer;font-size:14px;color:var(--accent);padding:8px 0}p{line-height:1.5;margin:9px 0}#status{min-height:20px}textarea{resize:vertical} @media(prefers-color-scheme:dark){:root{--bg:#191421;--card:#292134;--fg:#eee;--muted:#c5b6d4;--line:#44364f;--accent:#b89ae6;--tint:#3b2c4d}button{background:#69439b;color:white}button.secondary{background:var(--tint);color:var(--fg)}}</style></head>
-<body><header><div><h1>ツインエンジェル2</h1><small>実測・解析データ</small></div><small>Ver.0.6</small></header><main id="main"></main><nav aria-label="メインメニュー"><button onclick="show(0)">実測</button><button onclick="show(1)">設定示唆</button><button onclick="show(2)">解析情報</button><button onclick="show(3)">設定</button></nav><script>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#69439b"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="ツイン2"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="robots" content="noindex,nofollow"><title>Personal Log</title><style>:root{color-scheme:light dark;--bg:#f5f0fa;--card:#fff;--fg:#30263e;--muted:#776b83;--line:#ded5e7;--accent:#69439b;--tint:#eee5f9}*{box-sizing:border-box}body{font:16px -apple-system,BlinkMacSystemFont,"Noto Sans",sans-serif;background:var(--bg);color:var(--fg);margin:0;padding:calc(16px + env(safe-area-inset-top)) 16px calc(92px + env(safe-area-inset-bottom));max-width:660px;margin-inline:auto}header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:18px}h1{font-size:23px;margin:0 0 4px}h2{font-size:19px;margin:0 0 14px}h3{font-size:15px;margin:18px 0 6px}section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}small,.muted{color:var(--muted);font-size:13px;line-height:1.5}label{display:block;margin:10px 0;font-size:14px;font-weight:600}input,textarea,button{font:inherit;box-sizing:border-box;border:1px solid var(--line);border-radius:9px;padding:10px;color:inherit;background:var(--card)}input,textarea{width:100%;margin-top:5px;min-height:44px;font-size:16px}button{cursor:pointer;min-height:44px;background:var(--accent);color:white;border:0;font-weight:600}button.secondary{background:var(--tint);color:var(--fg)}a{color:var(--accent);text-underline-offset:3px}nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding:8px 6px calc(8px + env(safe-area-inset-bottom));gap:4px;z-index:2}nav button{flex:1;background:transparent;color:var(--muted);font-size:13px;padding:8px 3px}nav button[aria-current="page"]{background:var(--tint);color:var(--accent)}table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}td,th{padding:9px 3px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}td:first-child,th:first-child{text-align:left}th{color:var(--muted);font-weight:600}tr:last-child td{border-bottom:none}.pair,.metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px}.metric{padding:12px;border-radius:12px;background:var(--tint);min-width:0}.metric strong{display:block;font-size:21px;margin-top:5px;word-break:break-word;font-variant-numeric:tabular-nums}.countrow{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line)}.countrow:last-child{border-bottom:none}.countrow label{margin:0;flex:1;min-width:0;font-size:14px}.step{display:flex;align-items:center;gap:5px;flex-shrink:0}.step button{width:42px;padding:0;font-size:21px}.step input{width:54px;text-align:center;padding:5px 1px;margin:0;font-variant-numeric:tabular-nums}.step input::-webkit-inner-spin-button{-webkit-appearance:none}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.actions button{flex:1}details{margin-top:10px}summary{cursor:pointer;font-size:14px;color:var(--accent);padding:8px 0}p{line-height:1.5;margin:9px 0}#status{min-height:20px}textarea{resize:vertical}.ocr-row{padding:8px 10px;border:1px solid var(--line);border-radius:10px}.ocr-row small{display:block;margin-top:4px}.ocr-missing{border:2px solid #bc8617}.ocr-missing small{color:#9d6911}.ocr-derived{border:2px solid #468599}.ocr-derived small{color:#357487}.ocr-error{border:2px solid #bb4457}.ocr-error small{color:#ae354a}button:disabled{opacity:.5;cursor:wait}@media(prefers-color-scheme:dark){.ocr-missing small{color:#ffd277}.ocr-derived small{color:#a2dce9}.ocr-error small{color:#ffacb8}} @media(prefers-color-scheme:dark){:root{--bg:#191421;--card:#292134;--fg:#eee;--muted:#c5b6d4;--line:#44364f;--accent:#b89ae6;--tint:#3b2c4d}button{background:#69439b;color:white}button.secondary{background:var(--tint);color:var(--fg)}}</style></head>
+<body><header><div><h1>ツインエンジェル2</h1><small>実測・解析データ</small></div><small>Ver.0.7</small></header><main id="main"></main><nav aria-label="メインメニュー"><button onclick="show(0)">実測</button><button onclick="show(1)">設定示唆</button><button onclick="show(2)">解析情報</button><button onclick="show(3)">設定</button></nav><script>
 const $=id=>document.getElementById(id);
 const key='twin2-v01';
 const refs=[[273.1,448.9,169.8,178.1],[267.5,436.9,165.9,174.4],[262.1,425.6,162.2,170.9],[253,344.9,146,155.2],[248.2,337.8,143.1,152.7],[243.6,331,140.3,150.1]];
@@ -37,13 +37,143 @@ function estimate(g,b,m,n,k,c,detail,internal){
  const max=Math.max(...logs),w=logs.map(x=>Math.exp(x-max)),sum=w.reduce((a,b)=>a+b,0);return w.map(x=>100*x/sum)
 }
 function renderEstimate(){const el=$('estimateResult');if(!el)return;const o=data.obs,detail=$('detailMode').checked,internal=$('internalMode').checked;const v=estimate(number(o.g),number(o.b),number(o.m),number(o.ng),number(o.bag),number(o.cherry),detail,internal);el.innerHTML=v?v.map((x,i)=>'<div style="margin:9px 0">設定'+(i+1)+'　'+x.toFixed(1)+'%<div style="height:8px;background:var(--tint);border-radius:5px"><div style="height:8px;background:var(--accent);border-radius:5px;width:'+x+'%"></div></div></div>').join(''):'<p class="muted">必要なゲーム数と回数を入力してください（0回も明示入力）。</p>'}
-function estimatePanel(){return '<section><h2>設定別の相対期待度（試験版）</h2><label><input style="width:auto;min-height:0" type="checkbox" id="detailMode" checked onchange="renderEstimate()"> 小役も含める（カバン・チェリー）</label><label><input style="width:auto;min-height:0" type="checkbox" id="internalMode" onchange="renderEstimate()"> 内部抽選対象G（成立基準）を使用</label><div id="estimateResult"></div><p class="muted">全設定を同じ事前確率とした参考尤度。通常はカウンタ合算に合わせBIG・MBを比例補正する近似。詳細は小役とボーナスの相関を無視した近似で、実際の設定確率ではありません。空欄の小役・特殊ボーナスは計算外。設定示唆・未判明項目も計算外。</p></section><section><h2>マイスロ画像読み取り（試験版）</h2><p class="muted">画像は端末内で処理します。初回は外部OCRライブラリ・辞書の取得に通信が必要です。読み取り結果を確認し、必要な項目を手入力で修正してください。</p><input id="myImage" type="file" accept="image/*"><button onclick="readMyImage()">画像を読み取る</button><p id="ocrStatus" class="muted"></p><textarea id="ocrText" rows="5" placeholder="読み取り結果（修正可能）"></textarea><button class="secondary" onclick="parseMyText()">入力候補を作成</button><div id="ocrFields"></div></section>'}
-async function readMyImage(){const file=$('myImage').files[0],status=$('ocrStatus');if(!file){status.textContent='画像を選択してください';return}try{status.textContent='読み取り中…';if(!window.Tesseract)await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js';script.onload=resolve;script.onerror=reject;document.head.appendChild(script)});const result=await Tesseract.recognize(file,'jpn+eng');if(!$('ocrText'))return;$('ocrText').value=result.data.text;$('ocrStatus').textContent='読み取り完了。数値を確認してください。';parseMyText()}catch(e){if($('ocrStatus'))$('ocrStatus').textContent='読み取り失敗。手入力またはテキスト貼り付けを使用してください。'}}
-const ocrLabels=[['g','総ゲーム数（ボーナスを除く）'],['b','BIG合計（SBB含む）'],['m','MB合計'],['ng','小役集計対象G'],['bag','かばん回数'],['cherry','チェリー回数'],['chance','チャンス目回数（記録のみ）']];
-function extractMyText(raw){const lines=raw.normalize('NFKC').split(/\n/).map(x=>x.replace(/\s/g,''));function get(re,unit){for(const line of lines){const match=line.match(re);if(!match)continue;const tail=line.slice(match.index+match[0].length);const a=tail.match(new RegExp('^[:：]?([\\d,]+)'+unit));if(a)return Number(a[1].replaceAll(',',''))}return null}
-const g=get(/^総ゲーム数\(ボーナスを除く\)/,'G'),parts=[/^SBB回数/,/^BB\(赤同色\)回数/,/^BB\(青同色\)回数/,/^BB\(赤異色\)回数/,/^BB\(青異色\)回数/,/^赤MB回数/,/^青MB回数/].map(re=>get(re,'回'));const sum=a=>a.every(x=>x!==null)?a.reduce((x,y)=>x+y,0):null;let b=sum(parts.slice(0,5)),m=sum(parts.slice(5));const total=get(/^ボーナス回数/,'回');if(total!==null&&b!==null&&m!==null&&b+m!==total){b=null;m=null}return {g,ng:g,b,m,bag:get(/^(?:かばん|カバン)回数/,'回'),cherry:get(/^チェリー回数/,'回'),chance:get(/^チャンス目回数/,'回')}}
-function parseMyText(){const v=extractMyText($('ocrText').value);$('ocrFields').innerHTML=ocrLabels.map(([k,l])=>'<label>'+l+'<input id="ocr-'+k+'" type="number" min="0" step="1" value="'+esc(v[k])+'" placeholder="未確認"></label>').join('')+'<button onclick="applyMyText()">確認した数値を実測に反映</button><p class="muted">ボーナス除外Gを使用。BIG・MBは内訳が全て読めた場合に合算。未確認欄は空欄で反映します。</p>'}
-function applyMyText(){const patch={};for(const [k] of ocrLabels){const v=$('ocr-'+k).value;if(v===''){patch[k]='';continue}if(!Number.isSafeInteger(number(v))){alert('入力値を確認してください');return}patch[k]=v}if(!Object.keys(patch).length)return;if(!confirm('確認した数値を実測へ反映しますか？'))return;Object.assign(data.obs,patch);save();show(0);$('detailMode').checked=true;renderEstimate()}
+function estimatePanel(){return '<section><h2>設定別の相対期待度（試験版）</h2><label><input style="width:auto;min-height:0" type="checkbox" id="detailMode" checked onchange="renderEstimate()"> 小役も含める（カバン・チェリー）</label><label><input style="width:auto;min-height:0" type="checkbox" id="internalMode" onchange="renderEstimate()"> 内部抽選対象G（成立基準）を使用</label><div id="estimateResult"></div><p class="muted">全設定を同じ事前確率とした参考尤度。通常はカウンタ合算に合わせBIG・MBを比例補正する近似。詳細は小役とボーナスの相関を無視した近似で、実際の設定確率ではありません。空欄の小役・特殊ボーナスは計算外。設定示唆・未判明項目も計算外。</p></section><section><h2>マイスロ画像読み取り（試験版）</h2><p class="muted">画像は端末内で処理します。初回は外部OCRライブラリ・辞書の取得に通信が必要です。読み取り結果を確認し、必要な項目を手入力で修正してください。</p><input id="myImage" type="file" accept="image/*"><button id="ocrRead" onclick="readMyImage()">画像を読み取る</button><p id="ocrStatus" class="muted" role="status"></p><div id="ocrFields"></div><details><summary>読み取り文字・手動テキスト入力</summary><textarea id="ocrText" rows="5" placeholder="読み取り文字（修正・貼り付け可能）"></textarea><button class="secondary" onclick="parseMyText()">テキストから入力候補を作成</button></details></section>'}
+const ocrLabels=[['g','総ゲーム数（ボーナスを除く）'],['b','BIG合計（SBB含む）'],['m','MB合計'],['ng','小役集計対象G'],['bag','かばん回数'],['cherry','チェリー回数'],['chance','チャンス目回数（記録のみ）'],['total','ボーナス合計（照合用・保存しない）']];
+const validOcr=n=>Number.isSafeInteger(n)&&n>=0;
+const ocrSum=a=>a.every(validOcr)?a.reduce((x,y)=>x+y,0):null;
+// 背景色の帯を検出。行順の利用は既知の表構造が完全に一致した場合のみ。
+function detectMyTable(w,h,pixel){
+ const colors=[[0,0,255],[242,242,242],[147,219,255],[181,193,251]], names=['H','G','C','P'], bands=[];
+ function kind(y){const count=[0,0,0,0];for(const f of [.54,.61,.78,.95]){const p=pixel(Math.floor(w*f),y);const i=colors.findIndex(c=>c.every((v,k)=>Math.abs(v-p[k])<=15));if(i>=0)count[i]++}const i=count.findIndex(n=>n>=3);return i<0?'':names[i]}
+ let prev='',start=0;
+ for(let y=0;y<=h;y++){const k=y<h?kind(y):'';if(k!==prev){if(prev&&y-start>=w*.022)bands.push({kind:prev,y:start,end:y});prev=k;start=y}}
+ const headers=bands.map((r,i)=>r.kind==='H'?i:-1).filter(i=>i>=0);
+ const signature='H G C G C G C G C G C G H G C G C P P P P P P P'.replaceAll(' ','');
+ const first=headers.find(i=>bands.slice(i,i+signature.length).map(x=>x.kind).join('')===signature);
+ const rows=first===undefined?null:bands.slice(first,first+signature.length);
+ const layout=rows&&rows.every((r,i)=>i===0||i===12||Math.abs((r.end-r.y)-(rows[1].end-rows[1].y))<=w*.015)&&rows.every((r,i)=>i===0||r.y-rows[i-1].end<w*.015)?rows:null;
+ const table=bands.length>=5?{top:Math.max(0,bands[0].y-Math.round(w*.005)),bottom:Math.min(h,bands[bands.length-1].end+Math.round(w*.005))}:null;
+ return {table,layout};
+}
+async function prepareMyImage(file){
+ const img=new Image(),url=URL.createObjectURL(file);
+ try{await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=reject;img.src=url});
+ const canvas=document.createElement('canvas'),w=canvas.width=img.naturalWidth,h=canvas.height=img.naturalHeight,ctx=canvas.getContext('2d',{willReadFrequently:true});ctx.drawImage(img,0,0);
+ const data=ctx.getImageData(0,0,w,h).data,det=detectMyTable(w,h,(x,y)=>data.subarray((y*w+x)*4,(y*w+x)*4+3));
+ if(!det.table)return {image:canvas,numbers:null};
+ const crop=document.createElement('canvas'),left=Math.floor(w*.02),right=Math.ceil(w*.978);crop.width=right-left;crop.height=det.table.bottom-det.table.top;crop.getContext('2d').drawImage(canvas,left,det.table.top,crop.width,crop.height,0,0,crop.width,crop.height);
+ let numbers=null;
+ if(det.layout){
+  const selected=[1,2,3,4,6,7,8,13,17,18,19,20,21,22,23];
+  const strip=document.createElement('canvas'),x=Math.round(w*.60),width=Math.round(w*.746)-x,slot=Math.max(48,Math.round(w*.082));
+  strip.width=width+24;strip.height=slot*selected.length;
+  const c=strip.getContext('2d');c.fillStyle='#fff';c.fillRect(0,0,strip.width,strip.height);
+  for(let i=0;i<selected.length;i++){const row=det.layout[selected[i]],rh=row.end-row.y;c.drawImage(canvas,x,row.y,width,rh,12,i*slot+(slot-rh)/2,width,rh)}
+  numbers={image:strip,slot,count:selected.length};
+ }
+ return {image:crop,numbers};
+ }finally{URL.revokeObjectURL(url)}
+}
+function parseNumericRows(result,slot,count){
+ const values=Array(count).fill(null);
+ const lines=result.data.lines??result.data.blocks?.flatMap(b=>b.paragraphs.flatMap(p=>p.lines))??[];
+ if(lines.length){for(const l of lines){const n=l.text.trim().replaceAll(',',''),box=l.bbox;if(!/^\d+$/.test(n)||!box||l.confidence<60)continue;const i=Math.floor((box.y0+box.y1)/2/slot);if(i>=0&&i<count)values[i]=values[i]===null?Number(n):NaN}}
+ else{const rows=result.data.text.trim().split(/\n/).filter(s=>s.trim());if(rows.length===count)rows.forEach((s,i)=>{const t=s.trim().replaceAll(',','');if(/^\d+$/.test(t))values[i]=Number(t)})}
+ return values;
+}
+function positionalValues(a){
+ if(!a||a.length!==15)return null;
+ const [all,g,twin,brk,bag,cherry,chance,total,...parts]=a;
+ // 基本ゲーム数と全ボーナス内訳の照合に成功した場合のみ、行位置を根拠とした候補を採用。
+ if(![all,g,twin,brk,total].every(validOcr)||g<=0||g>all||twin+brk!==g||ocrSum(parts)!==total||total>g)return null;
+ return {g,ng:g,bag,cherry,chance,total,b:ocrSum(parts.slice(0,5)),m:ocrSum(parts.slice(5))};
+}
+function extractMyText(raw,position=null){
+ const lines=raw.normalize('NFKC').split(/\r?\n/).map(x=>x.replace(/\s/g,''));
+ const issues={},derived={};
+ function get(re,unit){
+  const values=[];
+  for(const line of lines){const match=line.match(re);if(!match)continue;
+   const tail=line.slice(match.index+match[0].length);
+   // 単位が崩れた場合も、明確なラベルの直後かつ行末・確率欄の手前の整数だけを許容。
+   const a=tail.match(new RegExp('^[:：]?([0-9][0-9,]*)\\s*(?:'+unit+'(?=$|[^0-9])|(?=$|\\())','i'));
+   if(a){const n=Number(a[1].replaceAll(',',''));if(validOcr(n))values.push(n)}
+  }
+  return values.length&&values.every(n=>n===values[0])?values[0]:null;
+ }
+ const g=get(/^総ゲーム数\(ボーナスを除く\)/,'G'),parts=[/^SBB(?:回数|回敷|回教)/,/^BB\(赤同色\)(?:回数|回敷|回教)/,/^BB\(青同色\)(?:回数|回敷|回教)/,/^BB\(赤異色\)(?:回数|回敷|回教)/,/^BB\(青異色\)(?:回数|回敷|回教)/,/^赤MB(?:回数|回敷|回教)/,/^青MB(?:回数|回敷|回教)/].map(re=>get(re,'回|囘|口|ロ'));
+ const bp=parts.slice(0,5),mp=parts.slice(5),sumKnown=a=>a.filter(validOcr).reduce((x,y)=>x+y,0);
+ let b=ocrSum(bp),m=ocrSum(mp),total=get(/^ボーナス(?:回数|回敷|回教)/,'回|囘|口|ロ');
+ const v={g,ng:g,b,m,total,bag:get(/^(?:かばん|カバン)(?:回数|回敷|回教)/,'回|囘|口|ロ'),cherry:get(/^チェリー(?:回数|回敷|回教)/,'回|囘|口|ロ'),chance:get(/^チャンス目(?:回数|回敷|回教)/,'回|囘|口|ロ')};
+ if(position){for(const [k] of ocrLabels){if(!validOcr(position[k]))continue;if(v[k]===null){v[k]=position[k];derived[k]='表の位置から読み取り'}else if(v[k]!==position[k]){v[k]=null;issues[k]='文字読み取りと数値欄が一致しません。画像で確認してください。'}}}
+ b=v.b;m=v.m;total=v.total;
+ // 一方の内訳がすべて判明し、他方の既知内訳と矛盾しないとき差分補完。
+ if(total!==null){
+  if(!issues.b&&!issues.m&&!issues.total){
+   if(b===null&&m!==null&&total-m>=sumKnown(bp)){v.b=total-m;derived.b='ボーナス合計 − MB で補完'}
+   if(m===null&&b!==null&&total-b>=sumKnown(mp)){v.m=total-b;derived.m='ボーナス合計 − BIG で補完'}
+  }
+  if((v.b!==null&&v.m!==null&&v.b+v.m!==total)||sumKnown(bp)+sumKnown(mp)>total||(v.b!==null&&v.b+sumKnown(mp)>total)||(v.m!==null&&v.m+sumKnown(bp)>total)||(v.b!==null&&v.b<sumKnown(bp))||(v.m!==null&&v.m<sumKnown(mp))){
+   v.b=null;v.m=null;delete derived.b;delete derived.m;issues.b=issues.m='ボーナス内訳と合計が矛盾しています。画像で確認してください。';
+  }
+ }
+ return {values:v,issues,derived};
+}
+let ocrReview=null;
+async function readMyImage(){
+ const input=$('myImage'),file=input.files[0],status=$('ocrStatus'),button=$('ocrRead');if(!file){status.textContent='画像を選択してください';return}
+ button.disabled=true;input.disabled=true;status.textContent='画像を読み取り中…';$('ocrFields').innerHTML='';$('ocrText').value='';ocrReview=null;let worker;
+ try{
+  if(!window.Tesseract)await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js';script.onload=resolve;script.onerror=reject;document.head.appendChild(script)});
+  const prepared=await prepareMyImage(file);
+  worker=await Tesseract.createWorker('jpn+eng',1);
+  await worker.setParameters({tessedit_pageseg_mode:'6'});
+  const result=await worker.recognize(prepared.image);
+  if($('ocrStatus')!==status)return;
+  $('ocrText').value=result.data.text;
+  let position=null;
+  if(prepared.numbers){
+   status.textContent='数値欄を照合中…';
+   try{await worker.reinitialize('eng',1);await worker.setParameters({tessedit_char_whitelist:'0123456789,',tessedit_pageseg_mode:'6'});
+    const nr=await worker.recognize(prepared.numbers.image);
+    position=positionalValues(parseNumericRows(nr,prepared.numbers.slot,prepared.numbers.count));
+   }catch(e){console.warn('numeric OCR fallback',e)}
+  }
+  if($('ocrStatus')!==status)return;
+  status.textContent='読み取り完了。数値を画像と照合してください。';
+  parseMyText(position);
+ }catch(e){if($('ocrStatus')===status)status.textContent='読み取り失敗。手入力またはテキスト貼り付けを使用してください。'}
+ finally{try{if(worker)await worker.terminate()}catch(e){}if($('ocrRead')===button){button.disabled=false;input.disabled=false}}
+}
+function parseMyText(position=null){
+ ocrReview=extractMyText($('ocrText').value,position);const {values:v}=ocrReview;
+ $('ocrFields').innerHTML='<h3>読み取り結果の確認</h3><p class="muted">画像と照合し、必要に応じて数値を修正してください。未取得・矛盾・補完を表示します。</p>'+ocrLabels.map(([k,l])=>'<label class="ocr-row" id="ocr-row-'+k+'">'+l+'<input id="ocr-'+k+'" type="number" inputmode="numeric" min="0" step="1" value="'+esc(v[k])+'" placeholder="未確認" oninput="reviewMyText(\''+k+'\')"><small id="ocr-note-'+k+'"></small></label>').join('')+'<p id="ocrWarning" class="muted" role="status"></p><button onclick="applyMyText()">確認した数値を実測に反映</button><p class="muted">ボーナス除外Gを使用。未確認欄は空欄で反映します。特殊ボーナスの手入力は変更しません。</p>';
+ reviewMyText();
+}
+function reviewMyText(changed){
+ if(!ocrReview||!$('ocrWarning'))return false;
+ if(changed){delete ocrReview.issues[changed];delete ocrReview.derived[changed]}
+ const v=Object.fromEntries(ocrLabels.map(([k])=>[k,number($('ocr-'+k).value)])),conflicts={};
+ const mark=(keys,msg)=>keys.forEach(k=>conflicts[k]=msg);
+ for(const [k] of ocrLabels)if(v[k]!==null&&!validOcr(v[k]))mark([k],'0以上の整数を入力してください。');
+ if(v.g!==null&&v.g===0)mark(['g'],'ゲーム数は1以上にしてください。');
+ if(v.ng!==null&&v.ng===0)mark(['ng'],'ゲーム数は1以上にしてください。');
+ if(validOcr(v.b)&&validOcr(v.m)&&validOcr(v.total)&&v.b+v.m!==v.total)mark(['b','m','total'],'BIG＋MBと合計が一致しません。合計が不明なら空欄にしてください。');
+ if(validOcr(v.g)&&((v.b??0)+(v.m??0)>v.g||(v.total??0)>v.g))mark(['g','b','m','total'],'ボーナス回数がゲーム数を超えています。');
+ if(validOcr(v.ng)&&((v.bag??0)+(v.cherry??0)>v.ng||(v.chance??0)>v.ng))mark(['ng','bag','cherry','chance'],'小役回数が集計ゲーム数を超えています。');
+ let missing=0;
+ for(const [k] of ocrLabels){const err=conflicts[k]||ocrReview.issues[k],empty=v[k]===null,derived=ocrReview.derived[k],row=$('ocr-row-'+k);row.className='ocr-row'+(err?' ocr-error':empty?' ocr-missing':derived?' ocr-derived':'');$('ocr-note-'+k).textContent=err||(empty?'未取得・要確認':derived||'');if(empty&&k!=='total')missing++}
+ $('ocrWarning').textContent=Object.keys(conflicts).length?'数値の矛盾を修正してください。':missing?missing+'項目が未確認です。空欄のままでは判別に使用されません。':'数値を画像と照合してから反映してください。';
+ return !Object.keys(conflicts).length;
+}
+function applyMyText(){
+ if(!reviewMyText()){alert('矛盾のある項目を修正してください');return}
+ const patch={};for(const [k] of ocrLabels){if(k==='total')continue;patch[k]=$('ocr-'+k).value}
+ if(Object.values(patch).every(v=>v==='')){alert('反映できる数値がありません');return}
+ const missing=Object.values(patch).filter(v=>v==='').length;
+ if(!confirm('確認した数値を実測へ反映しますか？'+(missing?' 未確認の'+missing+'項目は既存値も空欄にします。':'')))return;
+ Object.assign(data.obs,patch);save();show(0);$('detailMode').checked=true;renderEstimate()
+}
 
 function refreshMetrics(){if(tab!==0)return;renderEstimate();const o=data.obs;const sum=total(o.b,o.m);$('metrics').innerHTML=[metric('BIG',rate(o.g,o.b)),metric('MB',rate(o.g,o.m)),metric('ボーナス合算',rate(o.g,sum)),metric('AT出現率',rate(o.g,o.a))].join('');$('extraResult').innerHTML='<table><tr><th>項目</th><th>実測</th><th>設定1参考</th></tr>'+[['カバン',o.ng,o.bag,'1/71.6'],['チェリー',o.ng,o.cherry,'1/83.6'],['チャンス目',o.ng,o.chance,'1/107.8'],['ART純ハズレ',o.ag,o.miss,'1/16384']].map(([l,g,n,r])=>'<tr><td>'+l+'</td><td>'+esc(rate(g,n))+'</td><td>'+r+'</td></tr>').join('')+'</table>'}
 function cueTotal(items){return items.reduce((s,[k])=>s+(Number.isSafeInteger(number(data.cues[k]))?number(data.cues[k]):0),0)}
@@ -52,7 +182,7 @@ function show(t){tab=t;document.querySelectorAll('nav button').forEach((b,i)=>{i
 if(t===0){h='<section><h2>ボーナス・AT</h2>'+field('g','総ゲーム数（ボーナスを除く）')+stepper('b','BIG（SBIG含む）','','obs')+stepper('m','MB','','obs')+stepper('a','エンジェルタイム回数','','obs')+'<div class="metrics" id="metrics" style="margin-top:16px"></div><p class="muted">実測値を表示します。ATの設定別基準値は未確認です。</p></section><section><h2>小役・ART純ハズレ</h2>'+field('ng','小役集計対象ゲーム数')+stepper('bag','カバン','','obs')+stepper('cherry','チェリー','','obs')+stepper('chance','チャンス目','','obs')+field('ag','ART中の集計対象ゲーム数')+stepper('miss','ART純ハズレ','','obs')+'<div id="extraResult" style="margin-top:12px"></div><p class="muted">小役とARTの集計区間はそれぞれ別に入力してください。カバン・チェリーは設定別解析公開済みです。</p></section>'+ '<section><h2>特殊ボーナス（任意）</h2>'+field('loli','ロリロリBIG昇格回数')+field('loliN','通常時の異色BIG当選回数（昇格対象総数）')+field('superMB','超MB昇格回数')+field('superMBN','通常時のMB当選回数（昇格対象総数）')+'<p class="muted">回数・対象総数の両方が判明した場合のみ詳細判別に使用。空欄は除外、0は観測済み。全BB・MB回数で代用しないでください。</p></section>'+estimatePanel()+'<div class="actions"><button class="secondary" onclick="resetObs()">実測入力をリセット</button><button onclick="show(2)">解析情報を見る</button></div>';}
 if(t===1){h='<section><h2>示唆の出現記録</h2><div class="metrics" id="cueSummary"></div><p class="muted">出現回数を記録します。具体的な出現率が未判明の項目は設定確定として扱いません。</p></section>'+groups.map(g=>'<section><h2>'+g.title+'</h2><p class="muted">'+g.hint+'</p>'+g.items.map(([k,l,d])=>stepper(k,l,d,'cues')).join('')+'</section>').join('')+'<section><h2>その他の演出メモ</h2><small>MB中ボイス・終了画面等、示唆内容が未判明のものも自由に記録できます。</small><label for="notes">メモ<textarea id="notes" rows="4" placeholder="演出・ボーナス種別など">'+esc(data.notes)+'</textarea></label><details><summary>出典・演出の確認</summary>'+sourceLinks+'</details></section><div class="actions"><button class="secondary" onclick="resetCues()">示唆記録をリセット</button></div>';}
 if(t===2){h='<section><h2>設定別ボーナス確率</h2>'+compareTable()+'<p class="muted">BIG・MBは内部解析値（BIGはSBIG込み）。合算のカウンタ想定値とは基準が異なります。実測値との差だけで設定を特定することはできません。</p><p><a href="https://nana-press.com/kaiseki/machine/1155/41090/" target="_blank" rel="noopener noreferrer">出典：なな徹</a></p></section><section><h2>小役・ART・昇格率</h2><table><tr><th>項目</th><th>設定1</th></tr>'+[['カバン','1/71.6'],['チェリー','1/83.6'],['チャンス目','1/107.8'],['ART純ハズレ','1/16384'],['ロリロリBIG昇格','1.6%'],['超MB昇格','0.4%']].map(v=>'<tr><td>'+v[0]+'</td><td>'+v[1]+'</td></tr>').join('')+'</table><p class="muted">チャンス目・ART純ハズレは設定2～6未確認。昇格率は通常時の異色BIG・MB当選時の値です。</p></section><section><h2>12/22追加・設定別解析</h2><table><tr><th>設定</th><th>カバン</th><th>チェリー</th><th>ロリBIG</th><th>超MB</th></tr>'+smallRefs.map((r,i)=>'<tr><td>'+(i+1)+'</td><td>1/'+r[0].toFixed(1)+'</td><td>1/'+r[1].toFixed(1)+'</td><td>'+r[2]+'%</td><td>'+r[3]+'%</td></tr>').join('')+'</table><p><a href="https://1geki.jp/slot/l_twinangel2/0/">出典：一撃（メーカー原文未照合）</a></p></section><section><h2>設定示唆・参照先</h2>'+sourceLinks+'<p class="muted">2026/12/22確認。各解析サイトの調査情報です。MB＋特定確定画面の具体的な示唆、MB中ボイス・エンドカードの詳細は未確定のため記録のみ。</p></section>';}
-if(t===3){h='<section><h2>保存・バックアップ</h2><p class="muted">入力と示唆記録は端末内に自動保存されます。</p><div class="actions"><button onclick="download()">JSONバックアップ</button></div><label>バックアップ復元<input type="file" id="restore" accept=".json,application/json"></label><p class="muted">以前のバージョンの保存データも読み込めます。旧収支データは表示しませんが、誤消去を防ぐためバックアップ内に保持します。</p></section><section><h2>データ管理</h2><button class="secondary" onclick="resetAll()">現在の実測・示唆入力を全リセット</button><p class="muted">旧収支記録は消去しません。必要に応じてバックアップを保存してください。</p></section><section><h2>バージョン情報</h2><p>Ver.0.6</p><p class="muted">解析確認日：2026/12/22。インターネットに接続して起動すると更新されます。ホーム画面のアイコンは削除不要です。</p></section>';}
+if(t===3){h='<section><h2>保存・バックアップ</h2><p class="muted">入力と示唆記録は端末内に自動保存されます。</p><div class="actions"><button onclick="download()">JSONバックアップ</button></div><label>バックアップ復元<input type="file" id="restore" accept=".json,application/json"></label><p class="muted">以前のバージョンの保存データも読み込めます。旧収支データは表示しませんが、誤消去を防ぐためバックアップ内に保持します。</p></section><section><h2>データ管理</h2><button class="secondary" onclick="resetAll()">現在の実測・示唆入力を全リセット</button><p class="muted">旧収支記録は消去しません。必要に応じてバックアップを保存してください。</p></section><section><h2>バージョン情報</h2><p>Ver.0.7</p><p class="muted">解析確認日：2026/12/22。インターネットに接続して起動すると更新されます。ホーム画面のアイコンは削除不要です。</p></section>';}
 $('main').innerHTML=h;
 $('main').querySelectorAll('[data-obs]').forEach(el=>el.oninput=()=>{data.obs[el.dataset.obs]=el.value;save();refreshMetrics()});
 $('main').querySelectorAll('[data-counter]').forEach(el=>el.oninput=()=>{data[el.dataset.scope][el.dataset.counter]=el.value;save();refreshMetrics();refreshCues()});
@@ -68,3 +198,4 @@ async function restore(el){try{if(!el.files[0])return;const parsed=JSON.parse(aw
 show(0);
 if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(console.warn);
 </script></body></html>
+
